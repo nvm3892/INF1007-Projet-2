@@ -5,8 +5,16 @@ class DonneeInvalideError(Exception):
     """Levée lorsqu'une saisie ou une donnée ne respecte pas les règles attendues.
 
     Exemples : champ vide, valeur non numérique, valeur hors intervalle,
-    catégorie inconnue.
+    colonne manquante dans le CSV, catégorie inconnue.
     """
+
+
+class FichierIntrouvableError(Exception):
+    """Levée lorsqu'un fichier nécessaire (CSV, modèle, métadonnées) n'existe pas."""
+
+
+class ModeleNonEntraineError(Exception):
+    """Levée lorsqu'on demande une prédiction à un modèle pas encore entraîné."""
 
 
 def verifier_non_vide(valeur: str, nom_champ: str) -> str:

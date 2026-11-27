@@ -1,0 +1,4 @@
+[run]
+source = src
+# L interface Tkinter est verifiee a la main (voir README), pas par pytest
+omit = src/interface.py
